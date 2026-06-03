@@ -1,0 +1,25 @@
+.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environments
+venv/
+ENV/
+.env/
+.venv/
+
+# Editor settings
+.vscode/
+.idea/
+
+# macOS files
+.DS_Store
+
+# Distribution/build files
+build/
+dist/
+*.egg-info/
